@@ -1,0 +1,40 @@
+{
+  "generated_at_epoch": 1770543756,
+  "inputs": {
+    "docs_chunks": "C:\\Users\\casey\\rag-mat\\build\\chunks\\docs_chunks.jsonl",
+    "code_chunks": "C:\\Users\\casey\\rag-mat\\build\\chunks\\code_chunks.jsonl",
+    "components_seed": "./seed/components_seed.jsonl",
+    "patterns_seed": "./seed/patterns_seed.jsonl",
+    "rules_seed": "./seed/rules_seed.jsonl"
+  },
+  "outputs": {
+    "knowledge_objects": "C:\\Users\\casey\\rag-mat\\build\\knowledge\\knowledge_objects.jsonl",
+    "schema": "C:\\Users\\casey\\rag-mat\\build\\knowledge\\objects.schema.json",
+    "summary": "C:\\Users\\casey\\rag-mat\\build\\knowledge\\knowledge_summary.json",
+    "warnings": "C:\\Users\\casey\\rag-mat\\build\\knowledge\\knowledge_warnings.jsonl"
+  },
+  "counters": {
+    "code_index_entries": 3519,
+    "objects_written": 23969,
+    "doc_objects_written": 21311,
+    "doc_linked_to_code": 7028,
+    "dedup_doc": 2201,
+    "doc_inverted_tokens": 12903,
+    "docs_kept_for_inverted": 21311,
+    "code_linked_to_docs": 2065,
+    "code_objects_written": 2658,
+    "dedup_code": 861,
+    "seed_missing": 3
+  },
+  "notes": {
+    "dedup_keys": [
+      "doc: content hash",
+      "code: content hash + symbol + signature",
+      "seeds: content hash"
+    ],
+    "cross_linking": [
+      "doc->code by symbol mentions (qualified + token fallback)",
+      "code->docs by inverted token index from docs subset"
+    ]
+  }
+}

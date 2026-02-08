@@ -1,0 +1,9 @@
+{
+  "generated_at_epoch": 1770548403,
+  "api_base": "http://127.0.0.1:8000",
+  "tasks": "eval\\tasks.jsonl",
+  "profiles": "eval\\retrieval_profiles.json",
+  "timeout": 60,
+  "topk_for_diff": 10,
+  "task_count": 2
+}

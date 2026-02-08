@@ -1,0 +1,130 @@
+{
+  "corpus_dir": "C:\\Users\\casey\\rag-mat\\corpus_out",
+  "out_dir": "C:\\Users\\casey\\rag-mat\\build\\scan",
+  "hash_mode": "manifest",
+  "include_ext": [
+    ".py",
+    ".md",
+    ".mdx"
+  ],
+  "max_file_size_mb": 5.0,
+  "totals": {
+    "files_seen": 4095,
+    "files_indexed": 4093,
+    "files_skipped": 2
+  },
+  "counts_by_repo": {
+    "docs": 2322,
+    "langchain": 1613,
+    "langgraph": 158
+  },
+  "counts_by_ext": {
+    ".md": 197,
+    ".mdx": 2129,
+    ".py": 1767
+  },
+  "counts_by_category": {
+    "doc": 2326,
+    "api_source": 1461,
+    "other": 289,
+    "example": 17
+  },
+  "top_20_largest_files": [
+    {
+      "rel_path": "docs/src/oss/python/integrations/text_embedding/open_clip.mdx",
+      "size_bytes": 4003461
+    },
+    {
+      "rel_path": "docs/src/oss/python/integrations/document_loaders/image_captions.mdx",
+      "size_bytes": 3432768
+    },
+    {
+      "rel_path": "docs/src/oss/python/integrations/tools/nvidia_riva.mdx",
+      "size_bytes": 1061268
+    },
+    {
+      "rel_path": "docs/src/oss/python/integrations/llms/google_vertex_ai.mdx",
+      "size_bytes": 648001
+    },
+    {
+      "rel_path": "langgraph/libs/langgraph/tests/test_pregel_async.py",
+      "size_bytes": 305084
+    },
+    {
+      "rel_path": "docs/src/oss/python/integrations/document_loaders/epub.mdx",
+      "size_bytes": 302279
+    },
+    {
+      "rel_path": "langgraph/libs/langgraph/tests/test_pregel.py",
+      "size_bytes": 296432
+    },
+    {
+      "rel_path": "docs/src/oss/python/integrations/tools/tavily_extract.mdx",
+      "size_bytes": 252469
+    },
+    {
+      "rel_path": "docs/src/oss/python/integrations/tools/polygon.mdx",
+      "size_bytes": 232700
+    },
+    {
+      "rel_path": "langgraph/libs/langgraph/tests/test_large_cases.py",
+      "size_bytes": 221353
+    },
+    {
+      "rel_path": "docs/src/oss/python/integrations/vectorstores/google_bigquery_vector_search.mdx",
+      "size_bytes": 208898
+    },
+    {
+      "rel_path": "docs/src/oss/python/integrations/vectorstores/google_vertex_ai_feature_store.mdx",
+      "size_bytes": 208179
+    },
+    {
+      "rel_path": "docs/src/oss/python/integrations/retrievers/nimble.mdx",
+      "size_bytes": 173511
+    },
+    {
+      "rel_path": "langgraph/libs/langgraph/langgraph/pregel/main.py",
+      "size_bytes": 134622
+    },
+    {
+      "rel_path": "docs/src/oss/python/integrations/document_transformers/markdownify.mdx",
+      "size_bytes": 132494
+    },
+    {
+      "rel_path": "langgraph/libs/langgraph/tests/test_large_cases_async.py",
+      "size_bytes": 131124
+    },
+    {
+      "rel_path": "docs/src/oss/python/integrations/document_loaders/pdfminer.mdx",
+      "size_bytes": 116239
+    },
+    {
+      "rel_path": "docs/src/oss/langgraph/use-graph-api.mdx",
+      "size_bytes": 113599
+    },
+    {
+      "rel_path": "docs/src/oss/python/integrations/chat/anthropic.mdx",
+      "size_bytes": 107031
+    },
+    {
+      "rel_path": "docs/src/oss/javascript/integrations/chat/cohere.mdx",
+      "size_bytes": 101014
+    }
+  ],
+  "skipped": {
+    "count": 2,
+    "reasons": {
+      "ext_not_allowed": 1,
+      "too_large": 1
+    }
+  },
+  "manifest": {
+    "path": "C:\\Users\\casey\\rag-mat\\corpus_out\\manifest.jsonl",
+    "loaded": true,
+    "stats": {
+      "missing_path": 4095
+    },
+    "entries_indexed": 0
+  },
+  "generated_at_epoch": 1770541622
+}

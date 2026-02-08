@@ -1,0 +1,25 @@
+{
+  "generated_at_epoch": 1770550436,
+  "request": "Build a LangGraph supervisor with 3 workers that can use LangChain tools",
+  "mode": "hybrid",
+  "out_dir": "out\\supervisor_hybrid",
+  "generated_files": [
+    "out\\supervisor_hybrid\\app\\requirements.txt",
+    "out\\supervisor_hybrid\\app\\main.py",
+    "out\\supervisor_hybrid\\app\\tools.py",
+    "out\\supervisor_hybrid\\app\\workers.py",
+    "out\\supervisor_hybrid\\app\\graph.py"
+  ],
+  "smoke_test": {
+    "ran": true,
+    "passed": false,
+    "attempts": 0,
+    "logs": [
+      {
+        "step": "install",
+        "ok": false,
+        "log_tail": "Using Python 3.13.7 environment at: C:\\Users\\casey\\.venv\nerror: Failed to read metadata for: httpcore==1.0.9\n  Caused by: Failed to parse METADATA file: `C:\\Users\\casey\\.venv\\Lib\\site-packages\\httpcore-1.0.9.dist-info\\METADATA`\n  Caused by: Metadata field Name not found\n"
+      }
+    ]
+  }
+}

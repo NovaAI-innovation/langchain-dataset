@@ -1,0 +1,142 @@
+{
+  "generated_at_epoch": 1770542991,
+  "out": "C:\\Users\\casey\\rag-mat\\build\\chunks\\code_chunks.jsonl",
+  "inputs": {
+    "files_index": "C:\\Users\\casey\\rag-mat\\build\\scan\\files.jsonl",
+    "corpus_dir": "C:\\Users\\casey\\rag-mat\\corpus_out"
+  },
+  "params": {
+    "max_chars": 7000,
+    "include_examples": false,
+    "include_tests": false,
+    "split_large_classes": true,
+    "skip_private": true
+  },
+  "totals": {
+    "chunks": 3519,
+    "avg_chunk_len_chars": 2320.799943165672,
+    "total_code_chars": 8166895,
+    "unique_chunk_ids": 3519
+  },
+  "chunks_by_repo": {
+    "langchain": 2913,
+    "langgraph": 606
+  },
+  "top_20_largest_chunks": [
+    {
+      "chunk_id": "cc_f8e7690ee535d4b2b52970bf",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_f805bb89296ddd3110e55601",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_e2fb4c265c33553ee1235b9c",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_d8eb16358ecd916eb5ee68e2",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_c468dec834969fa733456c63",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_c095352c85fbfbb371280ee7",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_b9c3b80c2031e1ba225cab04",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_9cb1127bd61446871c30d5d3",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_943bc9c9fc5ce2ecf927659f",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_8f205783f6c565d9a7638eb0",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_8cf95f5b1730f187528fc6b6",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_8b527a0499c05e69472d9c02",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_79e9beae3326ad7167fb0f57",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_6ee4f146a928fdcb02ebc069",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_5abe8835212d6064c8125d79",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_56204f79d74d5acb7c360af1",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_4f6ea1e596236a19ba768c37",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_4c69144203fbe90318ad76cf",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_4c62c562d4e1920399a86e26",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    },
+    {
+      "chunk_id": "cc_3109c28d331fa7162f8f8ad2",
+      "rel_path": "langchain/libs/langchain/langchain_classic/chat_models/base.py",
+      "chars": 13017
+    }
+  ],
+  "counters": {
+    "skip_not_python": 2326,
+    "files_processed": 1454,
+    "skip_generated": 9,
+    "skip_wrong_category": 287,
+    "skip_examples_disabled": 17
+  },
+  "validation": {
+    "no_empty_code": true,
+    "no_duplicate_chunk_ids": true
+  },
+  "notes": {
+    "signature_rendering": "Uses ast.unparse where available; complex defaults collapsed to <DEFAULT>",
+    "module_import_path": "Best-effort conversion from rel_path"
+  }
+}

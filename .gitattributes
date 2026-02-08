@@ -1,0 +1,2 @@
+build/index/*.sqlite filter=lfs diff=lfs merge=lfs -text
+build/knowledge/*.jsonl filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,140 @@
+{
+  "generated_at_epoch": 1770542110,
+  "out": "C:\\Users\\casey\\rag-mat\\build\\chunks\\docs_chunks.jsonl",
+  "inputs": {
+    "files_index": "C:\\Users\\casey\\rag-mat\\build\\scan\\files.jsonl",
+    "corpus_dir": "C:\\Users\\casey\\rag-mat\\corpus_out"
+  },
+  "params": {
+    "max_chars": 3500,
+    "overlap_chars": 250,
+    "min_chars": 250,
+    "keep_code_blocks": "inline",
+    "strip_mdx": true,
+    "include_paths_regex": null,
+    "exclude_paths_regex": null
+  },
+  "totals": {
+    "chunks": 23512,
+    "avg_chunk_len_chars": 782.6314647839401,
+    "total_chunk_chars": 18401231
+  },
+  "chunks_by_repo": {
+    "docs": 23497,
+    "langchain": 7,
+    "langgraph": 8
+  },
+  "top_20_largest_chunks": [
+    {
+      "chunk_id": "dc_bad6bfd5fa3a875b22a052d1",
+      "rel_path": "docs/src/oss/python/integrations/vectorstores/google_vertex_ai_feature_store.mdx",
+      "chars": 202018
+    },
+    {
+      "chunk_id": "dc_8916a97f5a057059a16f766a",
+      "rel_path": "docs/src/oss/python/integrations/vectorstores/google_bigquery_vector_search.mdx",
+      "chars": 202018
+    },
+    {
+      "chunk_id": "dc_6266b227264c9f1308c6e1c0",
+      "rel_path": "docs/src/oss/python/integrations/tools/polygon.mdx",
+      "chars": 78972
+    },
+    {
+      "chunk_id": "dc_23da8162f4cd60eb71cdce16",
+      "rel_path": "docs/src/oss/python/integrations/providers/overview.mdx",
+      "chars": 22551
+    },
+    {
+      "chunk_id": "dc_7aea22e50613de869fa6efff",
+      "rel_path": "docs/src/oss/python/integrations/document_transformers/markdownify.mdx",
+      "chars": 19005
+    },
+    {
+      "chunk_id": "dc_d2829d457926c91a54df4ef7",
+      "rel_path": "docs/src/oss/python/integrations/tools/tavily_extract.mdx",
+      "chars": 13249
+    },
+    {
+      "chunk_id": "dc_4a40b4620e3fd5c8bdbde09f",
+      "rel_path": "docs/src/oss/python/integrations/tools/google_serper.mdx",
+      "chars": 10949
+    },
+    {
+      "chunk_id": "dc_e940a1c61f2739ef4a42a7a3",
+      "rel_path": "docs/src/oss/javascript/integrations/document_loaders/web_loaders/web_puppeteer.mdx",
+      "chars": 10574
+    },
+    {
+      "chunk_id": "dc_61f3d47293bf1f30a8bb3886",
+      "rel_path": "docs/src/oss/python/integrations/providers/clearml_tracking.mdx",
+      "chars": 9568
+    },
+    {
+      "chunk_id": "dc_a7794fe99491079e82756741",
+      "rel_path": "docs/src/oss/python/integrations/tools/polygon.mdx",
+      "chars": 8942
+    },
+    {
+      "chunk_id": "dc_adaaa2135fbb923ec479252f",
+      "rel_path": "docs/src/oss/python/integrations/document_transformers/markdownify.mdx",
+      "chars": 8530
+    },
+    {
+      "chunk_id": "dc_7034bd06f22375034a5b464c",
+      "rel_path": "docs/src/oss/python/integrations/document_loaders/url.mdx",
+      "chars": 8513
+    },
+    {
+      "chunk_id": "dc_d70a3cca93591236ffa986c4",
+      "rel_path": "docs/src/oss/python/integrations/tools/scrapeless_scraping_api.mdx",
+      "chars": 8423
+    },
+    {
+      "chunk_id": "dc_6c95b38d47b06da9e6e49c48",
+      "rel_path": "docs/src/oss/python/integrations/document_loaders/docusaurus.mdx",
+      "chars": 7926
+    },
+    {
+      "chunk_id": "dc_7685d3a48fc7c482171f1f2c",
+      "rel_path": "docs/src/oss/python/integrations/document_loaders/docusaurus.mdx",
+      "chars": 7728
+    },
+    {
+      "chunk_id": "dc_19537ed5261cf6e256eeb3a1",
+      "rel_path": "docs/src/oss/python/integrations/tools/searchapi.mdx",
+      "chars": 7561
+    },
+    {
+      "chunk_id": "dc_992cb1e26ae5252162328c72",
+      "rel_path": "docs/src/oss/python/integrations/tools/tavily_extract.mdx",
+      "chars": 7520
+    },
+    {
+      "chunk_id": "dc_daab35b50642cca823f81568",
+      "rel_path": "docs/src/oss/python/integrations/tools/amadeus.mdx",
+      "chars": 6562
+    },
+    {
+      "chunk_id": "dc_e0492f1bf97715b375732e54",
+      "rel_path": "docs/src/oss/python/integrations/graphs/rdflib_sparql.mdx",
+      "chars": 6532
+    },
+    {
+      "chunk_id": "dc_13a4056d9f8a2a774fdfb4ef",
+      "rel_path": "docs/src/oss/python/integrations/document_transformers/google_cloud_vertexai_rerank.mdx",
+      "chars": 6528
+    }
+  ],
+  "skipped": {},
+  "warnings": {
+    "no_headings_detected": 255,
+    "chunk_locator_fallback": 2437,
+    "mdx_stripped_lines": 981,
+    "huge_section": 36
+  },
+  "notes": {
+    "line_numbers": "1-based lines in original file text (including frontmatter if present)",
+    "char_offsets": "0-based char offsets in original file text (including frontmatter if present)"
+  }
+}

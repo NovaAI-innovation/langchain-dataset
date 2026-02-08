@@ -1,0 +1,980 @@
+{
+  "generated_at_epoch": 1770550436,
+  "request": "Build a LangGraph supervisor with 3 workers that can use LangChain tools",
+  "mode": "hybrid",
+  "intent": {
+    "want_supervisor": true,
+    "want_workers": true,
+    "worker_count": 3,
+    "want_tools": true
+  },
+  "langgraph_contract": {
+    "import_end_line": "from langgraph.graph import StateGraph, END",
+    "stop_kind": "steps",
+    "notes": "Uses END sentinel via `END: END` mapping and supervisor emits END to terminate."
+  },
+  "retrieval": [
+    {
+      "profile": "langgraph_docs",
+      "query": "Build a LangGraph supervisor with 3 workers that can use LangChain tools StateGraph conditional edges routing END supervisor worker controller router",
+      "request": {
+        "query": "Build a LangGraph supervisor with 3 workers that can use LangChain tools StateGraph conditional edges routing END supervisor worker controller router",
+        "k": 10,
+        "kinds": [
+          "doc_chunk"
+        ],
+        "frameworks": [
+          "langgraph"
+        ],
+        "repos": [
+          "docs"
+        ]
+      },
+      "hits": [
+        {
+          "id": "ko_6cefc054e191193c6c04db4a",
+          "score": 0.5775927901268005,
+          "kind": "doc_chunk",
+          "framework": "langgraph",
+          "repo": "docs",
+          "path": "docs/src/oss/langgraph/use-graph-api.mdx",
+          "authority_level": "conceptual",
+          "title": "Use the graph API",
+          "heading_path": [
+            "Add edges",
+            "Create branches",
+            "Conditional branching"
+          ],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/oss/langgraph/use-graph-api.mdx",
+              "lines": "2167-2251"
+            }
+          ]
+        },
+        {
+          "id": "ko_68c462005855721a78817049",
+          "score": 0.5604329705238342,
+          "kind": "doc_chunk",
+          "framework": "langgraph",
+          "repo": "docs",
+          "path": "docs/src/langsmith/trace-with-langgraph.mdx",
+          "authority_level": "conceptual",
+          "title": "Trace LangGraph applications",
+          "heading_path": [
+            "For LangSmith API keys linked to multiple workspaces, set the LANGSMITH_WORKSPACE_ID environment variable to specify which workspace to use.",
+            "3. Log a trace"
+          ],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/langsmith/trace-with-langgraph.mdx",
+              "lines": "119-199"
+            }
+          ]
+        },
+        {
+          "id": "ko_c5323f9c3f9f6b4e9e17a15b",
+          "score": 0.5550290942192078,
+          "kind": "doc_chunk",
+          "framework": "langgraph",
+          "repo": "docs",
+          "path": "docs/src/oss/langgraph/thinking-in-langgraph.mdx",
+          "authority_level": "conceptual",
+          "title": "Thinking in LangGraph",
+          "heading_path": [
+            "Compile with checkpointer for persistence, in case run graph with Local_Server --> Please compile without checkpointer"
+          ],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/oss/langgraph/thinking-in-langgraph.mdx",
+              "lines": "840-888"
+            }
+          ]
+        },
+        {
+          "id": "ko_6816b96dec01913e9ef6cc32",
+          "score": 0.5547976493835449,
+          "kind": "doc_chunk",
+          "framework": "langgraph",
+          "repo": "docs",
+          "path": "docs/src/oss/langgraph/observability.mdx",
+          "authority_level": "conceptual",
+          "title": "LangSmith Observability",
+          "heading_path": [
+            "Define the graph"
+          ],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/oss/langgraph/observability.mdx",
+              "lines": "188-220"
+            }
+          ]
+        },
+        {
+          "id": "ko_40d8375ad267d7809b063422",
+          "score": 0.5514317750930786,
+          "kind": "doc_chunk",
+          "framework": "langgraph",
+          "repo": "docs",
+          "path": "docs/src/oss/langgraph/overview.mdx",
+          "authority_level": "conceptual",
+          "title": "LangGraph overview",
+          "heading_path": [
+            "<Icon icon=\"download\" size={20} /> Install"
+          ],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/oss/langgraph/overview.mdx",
+              "lines": "15-86"
+            }
+          ]
+        },
+        {
+          "id": "ko_8100ed4ef0e39b599940c2c2",
+          "score": 0.5495727062225342,
+          "kind": "doc_chunk",
+          "framework": "langgraph",
+          "repo": "docs",
+          "path": "docs/src/langsmith/trace-with-langgraph.mdx",
+          "authority_level": "conceptual",
+          "title": "Trace LangGraph applications",
+          "heading_path": [
+            "Decorating the tool function will automatically trace it with the correct context"
+          ],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/langsmith/trace-with-langgraph.mdx",
+              "lines": "468-471"
+            }
+          ]
+        },
+        {
+          "id": "ko_04a7c26e468d0df48bd42981",
+          "score": 0.5490639209747314,
+          "kind": "doc_chunk",
+          "framework": "langgraph",
+          "repo": "docs",
+          "path": "docs/src/oss/langgraph/thinking-in-langgraph.mdx",
+          "authority_level": "conceptual",
+          "title": "Thinking in LangGraph",
+          "heading_path": [
+            "Add only the essential edges"
+          ],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/oss/langgraph/thinking-in-langgraph.mdx",
+              "lines": "836-840"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "langchain_docs",
+      "query": "Build a LangGraph supervisor with 3 workers that can use LangChain tools agents tool calling tools structured tools AgentExecutor Runnable invoke",
+      "request": {
+        "query": "Build a LangGraph supervisor with 3 workers that can use LangChain tools agents tool calling tools structured tools AgentExecutor Runnable invoke",
+        "k": 10,
+        "kinds": [
+          "doc_chunk"
+        ],
+        "frameworks": [
+          "langchain"
+        ],
+        "repos": [
+          "docs"
+        ]
+      },
+      "hits": [
+        {
+          "id": "ko_2758a588859ffd538499fa30",
+          "score": 0.6373293995857239,
+          "kind": "doc_chunk",
+          "framework": "langchain",
+          "repo": "docs",
+          "path": "docs/src/langsmith/cli.mdx",
+          "authority_level": "conceptual",
+          "title": "LangGraph CLI",
+          "heading_path": [],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/langsmith/cli.mdx",
+              "lines": "5-7"
+            }
+          ]
+        },
+        {
+          "id": "ko_210a9f6efd3cfb56180e37e6",
+          "score": 0.5926254987716675,
+          "kind": "doc_chunk",
+          "framework": "langchain",
+          "repo": "docs",
+          "path": "docs/src/oss/langchain/overview.mdx",
+          "authority_level": "conceptual",
+          "title": "LangChain overview",
+          "heading_path": [],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/oss/langchain/overview.mdx",
+              "lines": "6-23"
+            }
+          ]
+        },
+        {
+          "id": "ko_200e1e3e492f5070937cc313",
+          "score": 0.5793609023094177,
+          "kind": "doc_chunk",
+          "framework": "langchain",
+          "repo": "docs",
+          "path": "docs/src/oss/langchain/voice-agent.mdx",
+          "authority_level": "conceptual",
+          "title": "Build a voice agent with LangChain",
+          "heading_path": [
+            "Create agent with tools and memory",
+            "Putting it all together"
+          ],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/oss/langchain/voice-agent.mdx",
+              "lines": "696-718"
+            }
+          ]
+        },
+        {
+          "id": "ko_6fbcf3eb6eadad0d688b5e59",
+          "score": 0.5789298415184021,
+          "kind": "doc_chunk",
+          "framework": "langchain",
+          "repo": "docs",
+          "path": "docs/src/oss/langchain/agents.mdx",
+          "authority_level": "conceptual",
+          "title": "Agents",
+          "heading_path": [],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/oss/langchain/agents.mdx",
+              "lines": "4-55"
+            }
+          ]
+        },
+        {
+          "id": "ko_103cb9f52f679845e7618864",
+          "score": 0.5751821994781494,
+          "kind": "doc_chunk",
+          "framework": "langchain",
+          "repo": "docs",
+          "path": "docs/src/oss/javascript/migrate/langchain-v1.mdx",
+          "authority_level": "conceptual",
+          "title": "LangChain v1 migration guide",
+          "heading_path": [
+            "`createAgent`",
+            "Tools"
+          ],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/oss/javascript/migrate/langchain-v1.mdx",
+              "lines": "374-384"
+            }
+          ]
+        },
+        {
+          "id": "ko_cfc69014fcdc1743b180f242",
+          "score": 0.5714349150657654,
+          "kind": "doc_chunk",
+          "framework": "langchain",
+          "repo": "docs",
+          "path": "docs/src/oss/langchain/rag.mdx",
+          "authority_level": "conceptual",
+          "title": "Build a RAG agent with LangChain",
+          "heading_path": [
+            "If desired, specify custom instructions"
+          ],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/oss/langchain/rag.mdx",
+              "lines": "622-683"
+            }
+          ]
+        },
+        {
+          "id": "ko_76ac225dfed122ac808e3062",
+          "score": 0.5714187622070312,
+          "kind": "doc_chunk",
+          "framework": "langchain",
+          "repo": "docs",
+          "path": "docs/src/oss/concepts/products.mdx",
+          "authority_level": "conceptual",
+          "title": "Frameworks, runtimes, and harnesses",
+          "heading_path": [
+            "Agent runtimes (like LangGraph)",
+            "When to use LangGraph"
+          ],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/oss/concepts/products.mdx",
+              "lines": "77-86"
+            }
+          ]
+        },
+        {
+          "id": "ko_e2dd440fbb72a545c437ac30",
+          "score": 0.5706179738044739,
+          "kind": "doc_chunk",
+          "framework": "langchain",
+          "repo": "docs",
+          "path": "docs/src/oss/langchain/multi-agent/subagents-personal-assistant.mdx",
+          "authority_level": "conceptual",
+          "title": "Build a personal assistant with subagents",
+          "heading_path": [
+            "============================================================================",
+            "6. Add human-in-the-loop review"
+          ],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/oss/langchain/multi-agent/subagents-personal-assistant.mdx",
+              "lines": "1061-1143"
+            }
+          ]
+        },
+        {
+          "id": "ko_04d719cf4cfa3c0891d2868b",
+          "score": 0.5694154500961304,
+          "kind": "doc_chunk",
+          "framework": "langchain",
+          "repo": "docs",
+          "path": "docs/src/oss/langchain/rag.mdx",
+          "authority_level": "conceptual",
+          "title": "Build a RAG agent with LangChain",
+          "heading_path": [
+            "If desired, specify custom instructions"
+          ],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/oss/langchain/rag.mdx",
+              "lines": "69-175"
+            }
+          ]
+        },
+        {
+          "id": "ko_5de0362fd743095ae2a65b59",
+          "score": 0.5574893355369568,
+          "kind": "doc_chunk",
+          "framework": "langchain",
+          "repo": "docs",
+          "path": "docs/src/oss/langchain/overview.mdx",
+          "authority_level": "conceptual",
+          "title": "LangChain overview",
+          "heading_path": [
+            "Run the agent",
+            "<Icon icon=\"star\" size={20} /> Core benefits"
+          ],
+          "symbol_name": null,
+          "signature": null,
+          "citations": [
+            {
+              "path": "docs/src/oss/langchain/overview.mdx",
+              "lines": "79-92"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "langgraph_code",
+      "query": "Build a LangGraph supervisor with 3 workers that can use LangChain tools StateGraph add_node add_edge add_conditional_edges END router conditional edges pregel",
+      "request": {
+        "query": "Build a LangGraph supervisor with 3 workers that can use LangChain tools StateGraph add_node add_edge add_conditional_edges END router conditional edges pregel",
+        "k": 12,
+        "kinds": [
+          "code_chunk"
+        ],
+        "frameworks": [
+          "langgraph"
+        ],
+        "repos": [
+          "langgraph"
+        ],
+        "authority": [
+          "ground_truth"
+        ]
+      },
+      "hits": [
+        {
+          "id": "ko_1572f8065fd0797442028397",
+          "score": 0.5228521227836609,
+          "kind": "code_chunk",
+          "framework": "langgraph",
+          "repo": "langgraph",
+          "path": "langgraph/libs/langgraph/langgraph/pregel/_executor.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langgraph.libs.langgraph.langgraph.pregel._executor",
+          "signature": "module langgraph.libs.langgraph.langgraph.pregel._executor",
+          "citations": [
+            {
+              "path": "langgraph/libs/langgraph/langgraph/pregel/_executor.py",
+              "lines": "23-24"
+            }
+          ],
+          "score_reranked": 0.6228521227836609
+        },
+        {
+          "id": "ko_f662cc5ff46c65285af8a5c9",
+          "score": 0.4796786904335022,
+          "kind": "code_chunk",
+          "framework": "langgraph",
+          "repo": "langgraph",
+          "path": "langgraph/libs/langgraph/langgraph/graph/state.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langgraph.libs.langgraph.langgraph.graph.state",
+          "signature": "module langgraph.libs.langgraph.langgraph.graph.state",
+          "citations": [
+            {
+              "path": "langgraph/libs/langgraph/langgraph/graph/state.py",
+              "lines": "86-90"
+            }
+          ],
+          "score_reranked": 0.5796786904335022
+        },
+        {
+          "id": "ko_2a2ef9b4b2481310438676f3",
+          "score": 0.47961053252220154,
+          "kind": "code_chunk",
+          "framework": "langgraph",
+          "repo": "langgraph",
+          "path": "langgraph/libs/langgraph/bench/sequential.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langgraph.libs.langgraph.bench.sequential",
+          "signature": "module langgraph.libs.langgraph.bench.sequential",
+          "citations": [
+            {
+              "path": "langgraph/libs/langgraph/bench/sequential.py",
+              "lines": "1-1"
+            }
+          ],
+          "score_reranked": 0.5796105325222015
+        },
+        {
+          "id": "ko_fc56f2f6a29a5ec69a752c71",
+          "score": 0.4740332365036011,
+          "kind": "code_chunk",
+          "framework": "langgraph",
+          "repo": "langgraph",
+          "path": "langgraph/libs/langgraph/langgraph/pregel/protocol.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langgraph.libs.langgraph.langgraph.pregel.protocol",
+          "signature": "module langgraph.libs.langgraph.langgraph.pregel.protocol",
+          "citations": [
+            {
+              "path": "langgraph/libs/langgraph/langgraph/pregel/protocol.py",
+              "lines": "14-148"
+            }
+          ],
+          "score_reranked": 0.574033236503601
+        },
+        {
+          "id": "ko_45adcbe2c6968167282badd3",
+          "score": 0.4640061855316162,
+          "kind": "code_chunk",
+          "framework": "langgraph",
+          "repo": "langgraph",
+          "path": "langgraph/libs/langgraph/langgraph/pregel/_runner.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langgraph.libs.langgraph.langgraph.pregel._runner",
+          "signature": "module langgraph.libs.langgraph.langgraph.pregel._runner",
+          "citations": [
+            {
+              "path": "langgraph/libs/langgraph/langgraph/pregel/_runner.py",
+              "lines": "51-68"
+            }
+          ],
+          "score_reranked": 0.5640061855316162
+        },
+        {
+          "id": "ko_6dc32cd37a85be7f4f702b7c",
+          "score": 0.46307170391082764,
+          "kind": "code_chunk",
+          "framework": "langgraph",
+          "repo": "langgraph",
+          "path": "langgraph/libs/prebuilt/langgraph/prebuilt/tool_node.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langgraph.libs.prebuilt.langgraph.prebuilt.tool_node",
+          "signature": "module langgraph.libs.prebuilt.langgraph.prebuilt.tool_node",
+          "citations": [
+            {
+              "path": "langgraph/libs/prebuilt/langgraph/prebuilt/tool_node.py",
+              "lines": "92-278"
+            }
+          ],
+          "score_reranked": 0.5630717039108276
+        },
+        {
+          "id": "ko_f76ddf029b474d99ecdc8cb7",
+          "score": 0.46280279755592346,
+          "kind": "code_chunk",
+          "framework": "langgraph",
+          "repo": "langgraph",
+          "path": "langgraph/libs/langgraph/langgraph/pregel/_loop.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langgraph.libs.langgraph.langgraph.pregel._loop",
+          "signature": "module langgraph.libs.langgraph.langgraph.pregel._loop",
+          "citations": [
+            {
+              "path": "langgraph/libs/langgraph/langgraph/pregel/_loop.py",
+              "lines": "124-128"
+            }
+          ],
+          "score_reranked": 0.5628027975559234
+        },
+        {
+          "id": "ko_d20d79033911db8d132befc5",
+          "score": 0.4577142894268036,
+          "kind": "code_chunk",
+          "framework": "langgraph",
+          "repo": "langgraph",
+          "path": "langgraph/libs/langgraph/langgraph/pregel/_algo.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langgraph.libs.langgraph.langgraph.pregel._algo",
+          "signature": "module langgraph.libs.langgraph.langgraph.pregel._algo",
+          "citations": [
+            {
+              "path": "langgraph/libs/langgraph/langgraph/pregel/_algo.py",
+              "lines": "84-1196"
+            }
+          ],
+          "score_reranked": 0.5577142894268036
+        },
+        {
+          "id": "ko_3562a17c4e6f0b3c45a469dc",
+          "score": 0.4561830759048462,
+          "kind": "code_chunk",
+          "framework": "langgraph",
+          "repo": "langgraph",
+          "path": "langgraph/libs/langgraph/langgraph/pregel/remote.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langgraph.libs.langgraph.langgraph.pregel.remote",
+          "signature": "module langgraph.libs.langgraph.langgraph.pregel.remote",
+          "citations": [
+            {
+              "path": "langgraph/libs/langgraph/langgraph/pregel/remote.py",
+              "lines": "66-77"
+            }
+          ],
+          "score_reranked": 0.5561830759048462
+        },
+        {
+          "id": "ko_be1e22919d8b76c9c2892719",
+          "score": 0.44364213943481445,
+          "kind": "code_chunk",
+          "framework": "langgraph",
+          "repo": "langgraph",
+          "path": "langgraph/libs/langgraph/langgraph/pregel/debug.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langgraph.libs.langgraph.langgraph.pregel.debug",
+          "signature": "module langgraph.libs.langgraph.langgraph.pregel.debug",
+          "citations": [
+            {
+              "path": "langgraph/libs/langgraph/langgraph/pregel/debug.py",
+              "lines": "28-298"
+            }
+          ],
+          "score_reranked": 0.5436421394348144
+        },
+        {
+          "id": "ko_535d1a60556dca1fc76bf683",
+          "score": 0.443410187959671,
+          "kind": "code_chunk",
+          "framework": "langgraph",
+          "repo": "langgraph",
+          "path": "langgraph/libs/langgraph/langgraph/graph/state.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "StateGraph",
+          "signature": "class StateGraph(Generic[StateT, ContextT, InputT, OutputT]):",
+          "citations": [
+            {
+              "path": "langgraph/libs/langgraph/langgraph/graph/state.py",
+              "lines": "112-1153"
+            }
+          ],
+          "score_reranked": 0.543410187959671
+        },
+        {
+          "id": "ko_b063eb22bc4d6a9f0492aecf",
+          "score": 0.4423806369304657,
+          "kind": "code_chunk",
+          "framework": "langgraph",
+          "repo": "langgraph",
+          "path": "langgraph/libs/prebuilt/langgraph/prebuilt/__init__.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langgraph.libs.prebuilt.langgraph.prebuilt.__init__",
+          "signature": "module langgraph.libs.prebuilt.langgraph.prebuilt.__init__",
+          "citations": [
+            {
+              "path": "langgraph/libs/prebuilt/langgraph/prebuilt/__init__.py",
+              "lines": "13-21"
+            }
+          ],
+          "score_reranked": 0.5423806369304657
+        }
+      ]
+    },
+    {
+      "profile": "langchain_code",
+      "query": "Build a LangGraph supervisor with 3 workers that can use LangChain tools AgentExecutor tools bind_tools Runnable invoke ainvoke",
+      "request": {
+        "query": "Build a LangGraph supervisor with 3 workers that can use LangChain tools AgentExecutor tools bind_tools Runnable invoke ainvoke",
+        "k": 12,
+        "kinds": [
+          "code_chunk"
+        ],
+        "frameworks": [
+          "langchain"
+        ],
+        "repos": [
+          "langchain"
+        ],
+        "authority": [
+          "ground_truth"
+        ]
+      },
+      "hits": [
+        {
+          "id": "ko_79fcadc78314f1312a3d23f3",
+          "score": 0.5110203623771667,
+          "kind": "code_chunk",
+          "framework": "langchain",
+          "repo": "langchain",
+          "path": "langchain/libs/langchain/langchain_classic/agents/tools.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langchain.libs.langchain.langchain_classic.agents.tools",
+          "signature": "module langchain.libs.langchain.langchain_classic.agents.tools",
+          "citations": [
+            {
+              "path": "langchain/libs/langchain/langchain_classic/agents/tools.py",
+              "lines": "48-48"
+            }
+          ],
+          "score_reranked": 0.6110203623771667
+        },
+        {
+          "id": "ko_d028333ff8cbaeea2139a5e7",
+          "score": 0.5030439496040344,
+          "kind": "code_chunk",
+          "framework": "langchain",
+          "repo": "langchain",
+          "path": "langchain/libs/langchain/langchain_classic/agents/load_tools.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langchain.libs.langchain.langchain_classic.agents.load_tools",
+          "signature": "module langchain.libs.langchain.langchain_classic.agents.load_tools",
+          "citations": [
+            {
+              "path": "langchain/libs/langchain/langchain_classic/agents/load_tools.py",
+              "lines": "5-8"
+            }
+          ],
+          "score_reranked": 0.6030439496040344
+        },
+        {
+          "id": "ko_d345d8d47bcaa5117ef89445",
+          "score": 0.49108630418777466,
+          "kind": "code_chunk",
+          "framework": "langchain",
+          "repo": "langchain",
+          "path": "langchain/libs/langchain/langchain_classic/tools/graphql/tool.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langchain.libs.langchain.langchain_classic.tools.graphql.tool",
+          "signature": "module langchain.libs.langchain.langchain_classic.tools.graphql.tool",
+          "citations": [
+            {
+              "path": "langchain/libs/langchain/langchain_classic/tools/graphql/tool.py",
+              "lines": "5-23"
+            }
+          ],
+          "score_reranked": 0.5910863041877746
+        },
+        {
+          "id": "ko_0f4e564bb8ba13a9014ab0f8",
+          "score": 0.4902937412261963,
+          "kind": "code_chunk",
+          "framework": "langchain",
+          "repo": "langchain",
+          "path": "langchain/libs/langchain/langchain_classic/tools/google_jobs/tool.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langchain.libs.langchain.langchain_classic.tools.google_jobs.tool",
+          "signature": "module langchain.libs.langchain.langchain_classic.tools.google_jobs.tool",
+          "citations": [
+            {
+              "path": "langchain/libs/langchain/langchain_classic/tools/google_jobs/tool.py",
+              "lines": "5-23"
+            }
+          ],
+          "score_reranked": 0.5902937412261963
+        },
+        {
+          "id": "ko_1beff4a7d44502f68c7a202a",
+          "score": 0.48805999755859375,
+          "kind": "code_chunk",
+          "framework": "langchain",
+          "repo": "langchain",
+          "path": "langchain/libs/langchain/langchain_classic/agents/agent_toolkits/gitlab/toolkit.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langchain.libs.langchain.langchain_classic.agents.agent_toolkits.gitlab.toolkit",
+          "signature": "module langchain.libs.langchain.langchain_classic.agents.agent_toolkits.gitlab.toolkit",
+          "citations": [
+            {
+              "path": "langchain/libs/langchain/langchain_classic/agents/agent_toolkits/gitlab/toolkit.py",
+              "lines": "5-25"
+            }
+          ],
+          "score_reranked": 0.5880599975585937
+        },
+        {
+          "id": "ko_e58ca35cd60c50db1451b698",
+          "score": 0.48574966192245483,
+          "kind": "code_chunk",
+          "framework": "langchain",
+          "repo": "langchain",
+          "path": "langchain/libs/langchain/langchain_classic/agents/agent_toolkits/playwright/toolkit.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langchain.libs.langchain.langchain_classic.agents.agent_toolkits.playwright.toolkit",
+          "signature": "module langchain.libs.langchain.langchain_classic.agents.agent_toolkits.playwright.toolkit",
+          "citations": [
+            {
+              "path": "langchain/libs/langchain/langchain_classic/agents/agent_toolkits/playwright/toolkit.py",
+              "lines": "5-27"
+            }
+          ],
+          "score_reranked": 0.5857496619224548
+        },
+        {
+          "id": "ko_5f17c56d64e805f531fa9e66",
+          "score": 0.4834597408771515,
+          "kind": "code_chunk",
+          "framework": "langchain",
+          "repo": "langchain",
+          "path": "langchain/libs/langchain/langchain_classic/agents/agent_toolkits/multion/toolkit.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langchain.libs.langchain.langchain_classic.agents.agent_toolkits.multion.toolkit",
+          "signature": "module langchain.libs.langchain.langchain_classic.agents.agent_toolkits.multion.toolkit",
+          "citations": [
+            {
+              "path": "langchain/libs/langchain/langchain_classic/agents/agent_toolkits/multion/toolkit.py",
+              "lines": "5-25"
+            }
+          ],
+          "score_reranked": 0.5834597408771515
+        },
+        {
+          "id": "ko_9b037dd00202d11f6e1b4b8d",
+          "score": 0.48291346430778503,
+          "kind": "code_chunk",
+          "framework": "langchain",
+          "repo": "langchain",
+          "path": "langchain/libs/langchain/langchain_classic/agents/output_parsers/openai_tools.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langchain.libs.langchain.langchain_classic.agents.output_parsers.openai_tools",
+          "signature": "module langchain.libs.langchain.langchain_classic.agents.output_parsers.openai_tools",
+          "citations": [
+            {
+              "path": "langchain/libs/langchain/langchain_classic/agents/output_parsers/openai_tools.py",
+              "lines": "12-12"
+            }
+          ],
+          "score_reranked": 0.582913464307785
+        },
+        {
+          "id": "ko_4eb28b0ca14451087e76a600",
+          "score": 0.48273780941963196,
+          "kind": "code_chunk",
+          "framework": "langchain",
+          "repo": "langchain",
+          "path": "langchain/libs/langchain/langchain_classic/agents/agent_toolkits/github/toolkit.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langchain.libs.langchain.langchain_classic.agents.agent_toolkits.github.toolkit",
+          "signature": "module langchain.libs.langchain.langchain_classic.agents.agent_toolkits.github.toolkit",
+          "citations": [
+            {
+              "path": "langchain/libs/langchain/langchain_classic/agents/agent_toolkits/github/toolkit.py",
+              "lines": "5-69"
+            }
+          ],
+          "score_reranked": 0.5827378094196319
+        },
+        {
+          "id": "ko_786b885dee2b2590b2e09474",
+          "score": 0.4819570779800415,
+          "kind": "code_chunk",
+          "framework": "langchain",
+          "repo": "langchain",
+          "path": "langchain/libs/langchain/langchain_classic/agents/agent.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "AgentExecutor",
+          "signature": "class AgentExecutor(Chain):",
+          "citations": [
+            {
+              "path": "langchain/libs/langchain/langchain_classic/agents/agent.py",
+              "lines": "1012-1792"
+            }
+          ],
+          "score_reranked": 0.5819570779800415
+        },
+        {
+          "id": "ko_52ddf13304d067dd6678c992",
+          "score": 0.4780620038509369,
+          "kind": "code_chunk",
+          "framework": "langchain",
+          "repo": "langchain",
+          "path": "langchain/libs/langchain/langchain_classic/llms/cloudflare_workersai.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langchain.libs.langchain.langchain_classic.llms.cloudflare_workersai",
+          "signature": "module langchain.libs.langchain.langchain_classic.llms.cloudflare_workersai",
+          "citations": [
+            {
+              "path": "langchain/libs/langchain/langchain_classic/llms/cloudflare_workersai.py",
+              "lines": "5-25"
+            }
+          ],
+          "score_reranked": 0.5780620038509369
+        },
+        {
+          "id": "ko_9ec1a14dc183928335ef0375",
+          "score": 0.4760773181915283,
+          "kind": "code_chunk",
+          "framework": "langchain",
+          "repo": "langchain",
+          "path": "langchain/libs/langchain/langchain_classic/agents/agent_toolkits/slack/toolkit.py",
+          "authority_level": "ground_truth",
+          "title": null,
+          "heading_path": null,
+          "symbol_name": "langchain.libs.langchain.langchain_classic.agents.agent_toolkits.slack.toolkit",
+          "signature": "module langchain.libs.langchain.langchain_classic.agents.agent_toolkits.slack.toolkit",
+          "citations": [
+            {
+              "path": "langchain/libs/langchain/langchain_classic/agents/agent_toolkits/slack/toolkit.py",
+              "lines": "5-23"
+            }
+          ],
+          "score_reranked": 0.5760773181915283
+        }
+      ]
+    }
+  ],
+  "top_hit_ids": {
+    "docs": [
+      "ko_6cefc054e191193c6c04db4a",
+      "ko_68c462005855721a78817049",
+      "ko_c5323f9c3f9f6b4e9e17a15b",
+      "ko_6816b96dec01913e9ef6cc32",
+      "ko_40d8375ad267d7809b063422",
+      "ko_8100ed4ef0e39b599940c2c2",
+      "ko_04a7c26e468d0df48bd42981",
+      "ko_2758a588859ffd538499fa30",
+      "ko_210a9f6efd3cfb56180e37e6",
+      "ko_200e1e3e492f5070937cc313",
+      "ko_6fbcf3eb6eadad0d688b5e59",
+      "ko_103cb9f52f679845e7618864",
+      "ko_cfc69014fcdc1743b180f242",
+      "ko_76ac225dfed122ac808e3062",
+      "ko_e2dd440fbb72a545c437ac30"
+    ],
+    "code": [
+      "ko_1572f8065fd0797442028397",
+      "ko_f662cc5ff46c65285af8a5c9",
+      "ko_2a2ef9b4b2481310438676f3",
+      "ko_fc56f2f6a29a5ec69a752c71",
+      "ko_45adcbe2c6968167282badd3",
+      "ko_6dc32cd37a85be7f4f702b7c",
+      "ko_f76ddf029b474d99ecdc8cb7",
+      "ko_d20d79033911db8d132befc5",
+      "ko_3562a17c4e6f0b3c45a469dc",
+      "ko_be1e22919d8b76c9c2892719",
+      "ko_79fcadc78314f1312a3d23f3",
+      "ko_d028333ff8cbaeea2139a5e7",
+      "ko_d345d8d47bcaa5117ef89445",
+      "ko_0f4e564bb8ba13a9014ab0f8",
+      "ko_1beff4a7d44502f68c7a202a",
+      "ko_e58ca35cd60c50db1451b698",
+      "ko_5f17c56d64e805f531fa9e66",
+      "ko_9b037dd00202d11f6e1b4b8d",
+      "ko_4eb28b0ca14451087e76a600",
+      "ko_786b885dee2b2590b2e09474"
+    ]
+  }
+}

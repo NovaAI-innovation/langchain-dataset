@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KnowledgeObject",
+  "type": "object",
+  "required": [
+    "id",
+    "kind",
+    "framework",
+    "repo",
+    "path",
+    "authority_level",
+    "content",
+    "metadata"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "doc_chunk",
+        "code_chunk",
+        "component",
+        "pattern",
+        "rule"
+      ]
+    },
+    "framework": {
+      "type": "string",
+      "enum": [
+        "langchain",
+        "langgraph"
+      ]
+    },
+    "repo": {
+      "type": "string"
+    },
+    "path": {
+      "type": "string"
+    },
+    "authority_level": {
+      "type": "string",
+      "enum": [
+        "conceptual",
+        "ground_truth",
+        "example",
+        "reference"
+      ]
+    },
+    "content": {
+      "type": "string"
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "topics": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "component_type": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "references": {
+          "type": "object"
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "related_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

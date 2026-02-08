@@ -1,0 +1,2 @@
+{"task_id":"lg_supervisor_001","query":"How do I build a supervisor agent in LangGraph?","retrieval_profile":"langgraph_supervisor","k":10,"must_include":[{"framework":"langgraph","min_hits":2}],"must_not_include":[{"path_contains":"docs/src/langsmith"}]}
+{"task_id":"lg_stategraph_001","query":"StateGraph conditional edges routing example","retrieval_profile":"langgraph_code_only","k":10,"must_include":[{"kind":"code_chunk","framework":"langgraph","min_hits":3}]}

@@ -1,0 +1,17 @@
+{
+    "langgraph_supervisor": {
+      "kinds": ["doc_chunk", "code_chunk"],
+      "frameworks": ["langgraph"],
+      "repos": ["docs", "langgraph"],
+      "authority": null,
+      "diversity": { "max_per_path": 2 }
+    },
+    "langgraph_code_only": {
+      "kinds": ["code_chunk"],
+      "frameworks": ["langgraph"],
+      "repos": ["langgraph"],
+      "authority": ["ground_truth"],
+      "diversity": { "max_per_path": 2 }
+    }
+  }
+  

@@ -1,0 +1,59 @@
+{
+  "prev_run": "20260208_035325",
+  "cur_run": "20260208_040003",
+  "topk": 10,
+  "diff": {
+    "lg_stategraph_001": {
+      "prev_top": [
+        "ko_07bad3da0dd29be49eedeca9",
+        "ko_4de8c95785bf44be68d1bbcb",
+        "ko_272616b4f79e3192b3ad6864",
+        "ko_535d1a60556dca1fc76bf683",
+        "ko_b572a2ed009a68427aa12cd8",
+        "ko_94f4da4e0f79a924a39e9ff9",
+        "ko_0410680aa71d5347008dd398",
+        "ko_6238b307cba60ad1b36bd326",
+        "ko_60521d6282d3503cbc15d79d"
+      ],
+      "cur_top": [
+        "ko_07bad3da0dd29be49eedeca9",
+        "ko_4de8c95785bf44be68d1bbcb",
+        "ko_272616b4f79e3192b3ad6864",
+        "ko_535d1a60556dca1fc76bf683",
+        "ko_b572a2ed009a68427aa12cd8",
+        "ko_94f4da4e0f79a924a39e9ff9",
+        "ko_0410680aa71d5347008dd398",
+        "ko_6238b307cba60ad1b36bd326",
+        "ko_60521d6282d3503cbc15d79d"
+      ],
+      "added": [],
+      "removed": []
+    },
+    "lg_supervisor_001": {
+      "prev_top": [
+        "ko_74183000e5909186523ac9f9",
+        "ko_503c1400d4ea34b0a26b2844",
+        "ko_aac13124f412e944307097f4",
+        "ko_86a1d86bd5bbef691dd151b6",
+        "ko_71f0bc80403f1021ffb5f333",
+        "ko_90ad785942bca8ef9fc0b584",
+        "ko_7f9e193d548c8cecc7ac9c31",
+        "ko_07c8e8b2ae59c532b062c416",
+        "ko_7d21d2776b5ebabc98e7dcb5"
+      ],
+      "cur_top": [
+        "ko_74183000e5909186523ac9f9",
+        "ko_503c1400d4ea34b0a26b2844",
+        "ko_aac13124f412e944307097f4",
+        "ko_86a1d86bd5bbef691dd151b6",
+        "ko_71f0bc80403f1021ffb5f333",
+        "ko_90ad785942bca8ef9fc0b584",
+        "ko_7f9e193d548c8cecc7ac9c31",
+        "ko_07c8e8b2ae59c532b062c416",
+        "ko_7d21d2776b5ebabc98e7dcb5"
+      ],
+      "added": [],
+      "removed": []
+    }
+  }
+}

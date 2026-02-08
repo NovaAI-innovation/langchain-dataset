@@ -1,0 +1,21 @@
+{
+  "generated_at_epoch": 1770545196,
+  "input": "C:\\Users\\casey\\rag-mat\\build\\knowledge\\knowledge_objects.jsonl",
+  "provider": "openai",
+  "model": "text-embedding-3-small",
+  "storage": "sqlite",
+  "embed_code_body": false,
+  "max_embed_chars": 6000,
+  "dim": 1536,
+  "counters": {
+    "skipped_unchanged": 18291,
+    "to_embed": 5678,
+    "embedded": 5678
+  },
+  "constraints": [
+    "Script 3 uses AST, not regex",
+    "Script 4 unifies schemas, not raw passthrough",
+    "Script 5 embeds incrementally (content-hash skip), not full recompute",
+    "Every embedded object has provenance (repo/path/references/citations)"
+  ]
+}
